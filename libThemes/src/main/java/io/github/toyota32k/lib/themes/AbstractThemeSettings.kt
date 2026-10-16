@@ -11,17 +11,17 @@ abstract class AbstractThemeSettings(
     override var contrastLevel: ContrastLevel = ContrastLevel.System
     override var dayNightMode: NightMode = NightMode.System
 
-    override fun update(themeData: ThemeData?, contrastLevel: ContrastLevel?, dayNightMode: NightMode?) {
+    override fun update(themeData: ThemeData, contrastLevel: ContrastLevel, dayNightMode: NightMode) {
         var changed = false
-        if (themeData != null && this.themeData.id != themeData.id) {
+        if (this.themeData.id != themeData.id) {
             this.themeData = themeData
             changed = true
         }
-        if (contrastLevel != null && this.contrastLevel!= contrastLevel) {
+        if (this.contrastLevel!= contrastLevel) {
             this.contrastLevel = contrastLevel
             changed = true
         }
-        if (dayNightMode != null && this.dayNightMode != dayNightMode) {
+        if (this.dayNightMode != dayNightMode) {
             this.dayNightMode = dayNightMode
             changed = true
         }

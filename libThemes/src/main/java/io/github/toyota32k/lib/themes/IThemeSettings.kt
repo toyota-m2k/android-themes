@@ -8,5 +8,5 @@ interface IThemeSettings {
     val contrastLevel: ContrastLevel
     val dayNightMode: NightMode
 
-    fun update(themeData: ThemeData?, contrastLevel: ContrastLevel?, dayNightMode: NightMode?)
+    fun update(themeData: ThemeData, contrastLevel: ContrastLevel, dayNightMode: NightMode)
 }
